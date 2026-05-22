@@ -1,0 +1,15 @@
+[31mAn unexpected error occurred:[39m
+SyntaxError: Error parsing C:\Users\Priva\OneDrive\Desktop\app\description et contenido app\proprio\package.json: Unexpected token '﻿', "﻿{
+  "name"... is not valid JSON
+    at parse (<anonymous>)
+    at readPackage (C:\Users\Priva\node_modules\ts-node\dist-raw\node-internal-modules-cjs-loader.js:104:20)
+    at readPackageScope (C:\Users\Priva\node_modules\ts-node\dist-raw\node-internal-modules-cjs-loader.js:129:19)
+    at assertScriptCanLoadAsCJSImpl (C:\Users\Priva\node_modules\ts-node\dist-raw\node-internal-modules-cjs-loader.js:567:15)
+    at Object.require.extensions.<computed> [as .ts] (C:\Users\Priva\node_modules\ts-node\src\index.ts:1610:5)
+    at Module.load (node:internal/modules/cjs/loader:1441:32)
+    at Function._load (node:internal/modules/cjs/loader:1263:12)
+    at TracingChannel.traceSync (node:diagnostics_channel:322:14)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:237:24)
+    at Module.require (node:internal/modules/cjs/loader:1463:12) {
+  path: 'C:\\Users\\Priva\\OneDrive\\Desktop\\app\\description et contenido app\\proprio\\package.json'
+}
